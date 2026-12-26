@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 import DocumentGenerator from './components/DocumentGenerator'
 import './App.css'
 
@@ -15,6 +16,7 @@ function App() {
       <footer className="app-footer">
         <p>© 2026 - API de Geração de Documentos</p>
       </footer>
+      <Analytics />
     </div>
   )
 }
